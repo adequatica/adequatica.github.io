@@ -105,7 +105,13 @@ Results of the test suite:
 - Playwright command time: 3,21 sec
 - Jest command time: 3,84 sec
 
-Jest and Playwright have approximately the same speed (although Playwright is insignificantly faster), but **Cypress is 4 times slower!** Unfortunately, it is unacceptable for API testing, where tests’ execution time is crucial.
+Jest and Playwright have approximately the same speed (although Playwright is insignificantly faster), but **Cypress is four times slower!** Unfortunately, it is unacceptable for API testing, where tests’ execution time is crucial.
+
+This result was valid at the time of the experiment with the following versions of applications:
+
+- Cypress: 12.15.0
+- Playwright: 1.35.1
+- Jest: 29.5.0
 
 Further reading:
 
@@ -116,6 +122,6 @@ Further reading:
 
 ---
 
-As I mentioned earlier, I was very skeptical about Playwright and Cypress as API testing tools before a try, which is why I was very surprised by the convenience of both of them. If I need to choose a tool for testing API and UI for a new web project, I will definitely take Playwright.
+As I mentioned earlier, I was very skeptical of Playwright and Cypress as API testing tools before trying them, which is why I was surprised by the convenience of both of them. If I need to choose a tool for testing API and UI for a new web project, I will definitely choose Playwright.
 
 Copy @ [Medium](https://javascript.plainenglish.io/api-testing-comparison-cypress-vs-playwright-vs-jest-2ff1f80c5a7b)
