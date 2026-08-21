@@ -11,9 +11,9 @@ If someone tells you about «a secret baccarat strategy» with a win rate of aro
 
 _Baccarat table in casino (GPT-4o Image Generation)_
 
-Baccarat is a highly popular card game found in casinos worldwide, from Macau to Las Vegas. Punto banco is a simplified version of baccarat. During the game of punto banco, the player’s moves are restricted by drawn cards. He simply chooses a hand: Punto (player), Banco (banker), or Égalité (tie), and then the entire process unfolds automatically with no skill required, unlike the _chemin de fer_ version of baccarat, where the player can make a decision to receive the third card. It was this version that [James Bond played](https://jamesbond.fandom.com/wiki/Baccarat).
+Baccarat is a highly popular card game found in casinos worldwide, from Macau to Las Vegas. Punto banco is a simplified version of baccarat. During the game of punto banco, the player’s moves are restricted by drawn cards. He simply chooses a hand: Punto (player), Banco (banker), or Égalité (tie), and then the entire process unfolds automatically with no skill required, unlike the _chemin de fer_ version of baccarat, which [James Bond played](https://jamesbond.fandom.com/wiki/Baccarat), where the player can make a decision to receive the third card.
 
-Baccarat (punto banco) is fundamentally a game of chance where each hand is statistically independent of the previous outcomes, and there is no strategy to beat the house in the long run. If that’s really the case (that you cannot beat the house), I want to find out how many rounds you can play before you run out of money (bankroll).
+Baccarat (punto banco) is fundamentally a game of chance where each hand is statistically independent of the previous outcomes, and **there is no strategy to beat the house in the long run.** If that’s really the case (that you cannot beat the house), I want to find out how many rounds you can play before you run out of money (bankroll).
 
 To solve this question, I need the game itself (the rules are given below), a simulator (the source code is available in the [GitHub repository](https://github.com/adequatica/punto-banco-golango)), and a list of different baccarat strategies for the simulations.
 
@@ -165,7 +165,7 @@ Betting always on Banco is more optimal because it has a slightly better win rat
 
 ### Always Bet on Égalité (Tie)
 
-This is the only strategy a gambler must avoid due to its poor win rate.
+This is the only strategy **a gambler must avoid due to its poor win rate.**
 
 | Strategy                       | Bet on Égalité |
 | ------------------------------ | -------------- |
@@ -436,7 +436,7 @@ Explanation of 1-3-2-6 algorithm:
 
 There is also a variation called the 1-3-2-4 system, which reduces the risk on the final bet by wagering 4 units instead of 6, helping to preserve some profits even if the last bet loses. Unfortunately, none of these strategies saves a gambler’s bankroll from being out-run. A gambler will run out of it in 490 rounds. It’s even faster than betting only on Égalité.
 
-So, progression strategies are much riskier than flat betting ones. Following negative progressions, a gambler will run out of bankroll about 6 times faster than betting always on Punto or Banco. However, **these strategies may be considered as a «winning» if a gambler can _stop the game himself_ in case of a profitable bankroll.**
+So, progression strategies are much riskier than flat betting ones. Following negative progressions, a gambler will run out of bankroll about 6 times faster than betting always on Punto or Banco. However, **these strategies may be considered as a «winning» if a gambler can _stop the game by himself_ in case of a profitable bankroll.**
 
 ## Summary
 
@@ -467,17 +467,13 @@ The results of this article are subject to several threats, including the correc
 
 As for the correctness of the simulator implementation, the way to end the game can be changed to a true «run out of money» when the bankroll is really empty (zero). Otherwise, with the current logic, the player may run out of available bankroll to bet further due to the extra-large next progressive bet, and the game ends with a profit. This flaw was described in the section of the simulator’s logic.
 
-The simulator has no betting limits for the martingale, paroli, Fibonacci, and D’Alembert strategies; however, real casinos often have maximum betting limits in place. For example, €1000 in [Casino de Monte-Carlo](https://www.montecarlosbm.com/en/casino-monaco/games/punto-banco-baccara) in Monaco.
+The simulator has no betting limits for the martingale, paroli, Fibonacci, and D’Alembert strategies; however, real casinos often have maximum betting limits in place. For example, [Casino de Monte-Carlo](https://www.montecarlosbm.com/en/casino-monaco/games/punto-banco-baccara) in Monaco has a €1000 limit.
 
 All simulations were made for a 6-deck shoe. However, an 8-deck shoe is also commonly used in casinos. Game sessions with an 8-deck shoe require further simulations.
 
 1М game session simulation (as it was made here) may not be enough for precise results.
 
-The behavior of a bankroll over time during a game session requires further study. For example, here are the trends of a bankroll during [random simulations](https://github.com/adequatica/punto-banco-golango/tree/main/datasets):
-
-![Sample bankroll trends during random sessions of baccarat (punto banco)](/assets/2025-09-02/02-bankroll-trends.png)
-
-_Sample bankroll trends during random sessions of baccarat (punto banco)_
+The behavior of a bankroll over time during a game session requires further study.  I have prepared [datasets of simulated punto banco games](https://github.com/adequatica/punto-banco-golango/tree/main/datasets) for anyone interested.
 
 ### References
 
