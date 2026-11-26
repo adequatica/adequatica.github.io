@@ -471,9 +471,9 @@ The simulator has no betting limits for the martingale, paroli, Fibonacci, and D
 
 All simulations were made for a 6-deck shoe. However, an 8-deck shoe is also commonly used in casinos. Game sessions with an 8-deck shoe require further simulations.
 
-1М game session simulation (as it was made here) may not be enough for precise results.
+1M game session simulation (as it was made here) may not be enough for precise results.
 
-The behavior of a bankroll over time during a game session requires further study.  I have prepared [datasets of simulated punto banco games](https://github.com/adequatica/punto-banco-golango/tree/main/datasets) for anyone interested.
+The behavior of a bankroll over time during a game session requires further study. I have prepared [datasets of simulated punto banco games](https://github.com/adequatica/punto-banco-golango/tree/main/datasets) for anyone interested.
 
 ### References
 

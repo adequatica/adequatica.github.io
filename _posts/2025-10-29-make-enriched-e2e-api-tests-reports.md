@@ -240,7 +240,7 @@ Please try to avoid using assertions as breakpoints within the logic of your tes
 Here is an example of this anti-pattern:
 
 ```go
-if someСondition {
+if someCondition {
   assert.True(t, true, "this logical branch is fine")
 } else {
   assert.True(t, false, "this logical branch is out of order")
